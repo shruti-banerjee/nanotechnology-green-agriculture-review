@@ -36,6 +36,19 @@ See [`visualizations.py`](./visualizations.py) to reproduce all charts.
 
 ---
 
+## Python Visualisation Script
+
+All charts are reproducible using [`visualizations.py`](visualizations.py).
+
+**To run:**
+```python
+pip install matplotlib numpy
+python visualizations.py
+```
+`Python` `Matplotlib` `NumPy` `Data Visualisation`
+
+---
+
 ## Table of Contents
 
 1. [Abstract](#abstract)
