@@ -10,6 +10,32 @@
 
 ---
 
+## Data Visualizations
+
+Key quantitative findings from this review, generated using Python (Matplotlib + NumPy).  
+See [`visualizations.py`](./visualizations.py) to reproduce all charts.
+
+### Chart 1 — Nickel nanoparticle inhibition of *Fusarium oxysporum* pathogens
+> Percentage mycelial growth inhibition at 50 ppm and 100 ppm (solid media, p ≤ 0.05)
+
+![Chart 1 - Fungal Inhibition](chart1_fungal_inhibition.png)
+
+---
+
+### Chart 2 — Conventional fertiliser nutrient uptake efficiency
+> How little of each nutrient actually reaches crops — the case for nanofertiliser alternatives
+
+![Chart 2 - Nutrient Efficiency](chart2_nutrient_efficiency.png)
+
+---
+
+### Chart 3 — Spore development reduction by nickel nanoparticles at 100 ppm
+> Conidial germination negatively affected in both *Fusarium* strains
+
+![Chart 3 - Spore Reduction](chart3_spore_reduction.png)
+
+---
+
 ## Table of Contents
 
 1. [Abstract](#abstract)
@@ -106,18 +132,7 @@ Nanopesticide delivery systems — including nanocapsules, nanocontainers, and n
 - Diminished runoff and reduced unwanted environmental movement
 - Greater efficacy demonstrated versus commercial counterparts (Kah & Hofmann, 2014)
 
-Kah et al. (2013) identified three important goals for nanopesticide research:
-1. Development of experimental protocols to reliably characterise fate properties
-2. Investigation of nanopesticide durability
-3. Evaluation of current environmental risk assessment approaches and where refinement is appropriate
-
 ### 6. Fertiliser Delivery
-
-Fertilisers are classified by their three primary nutrients: nitrogen (N), phosphorus (P), and potassium (K). Concerns with conventional fertilisers include:
-
-- Improper and excessive use
-- Groundwater contamination and aquatic eutrophication
-- Unbalanced nutrition and consumer effects
 
 **Nanofertiliser solutions:**
 - Slow-release nanofertilisers release nutrients throughout crop growth at a controlled rate, improving nutrient use efficiency (NUE) by ~6–17%
@@ -129,8 +144,6 @@ Fertilisers are classified by their three primary nutrients: nitrogen (N), phosp
 
 ## Structure of Nanomaterials in Agriculture
 
-Various nanomaterial structures are used in agriculture:
-
 | Structure | Description |
 |---|---|
 | Nanocarriers | Nanoscale delivery vehicles (NPs, nanocapsules, polymer conjugates, dendrimers, carbon nanotubes, gold nanoshells) |
@@ -140,83 +153,47 @@ Various nanomaterial structures are used in agriculture:
 | Nanosheets | Flat structures including nanoclays derived from volcanic ash |
 | Nanotubes | Carbon or metal nanotube structures |
 
-### Nanocarrier Applications in Agriculture
-
-**Crop management:** Delivery systems for agrochemicals, early detection of crop diseases, timed-release micronutrients, and smart nanodevices for nutrient delivery.
-
-**Weed management:** Target-specific herbicide molecules encapsulated in NPs can target specific receptors in roots or shoots of target weeds, inhibiting specific biochemical pathways such as glycolysis without off-target effects.
-
-**Encapsulation mechanism:** Improves stability against photolysis, hydrolysis, and microbial degradation, reducing chemical runoff and alleviating environmental problems.
-
 ---
 
 ## Recent Advances in NPs for Plant Protection
 
 ### Silicon NPs (SiNPs)
-
-Silicon (Si) is the second most abundant element on Earth. SiNPs confer:
-
 - Enhanced photosynthetic ability and relative water content
 - Increased chlorophylls, carotenoids, and proline levels
 - Improved water use efficiency and stomatal conductance under salt stress
-- Prolonged hormone release (e.g., mesoporous silica NPs entrapping abscisic acid improved drought resistance in *Arabidopsis thaliana*)
-- Protection of epicuticular wax layer under salt stress
+- Prolonged hormone release (mesoporous silica NPs entrapping abscisic acid improved drought resistance in *Arabidopsis thaliana*)
 
 ### Titanium Dioxide NPs (TiO₂ NPs)
-
 - At 0.01% exposure: increases chlorophyll content and biomass via antioxidant enzyme activation
 - Triggers expression of non-coding RNA involved in abiotic stress resistance
-- Improves hydration status by increasing nitrate reductase (NR) enzyme activity, leading to nitric oxide (NO) production and enhanced proline and glycine betaine synthesis
-- Regulates glutamate hydrogenase, glutamine synthase, and other enzymes for enhanced nutrient and essential oil production
+- Improves hydration status by increasing nitrate reductase (NR) enzyme activity
 
 ### Polymer Nano-Pesticides
-
-Polymer-based nanocarriers for encapsulating pesticides, including polysaccharides and polyesters. Key advantages:
 - Flexible to design and biodegradable (corn oil, beeswax, cashew gum)
 - Biocompatible with slow and controlled pesticide release
 - Forms include nanogels, nanospheres, and nanofibers
-
-### Solid NPs as Nano-Pesticides
-
-Inert dusts of alumina, silica, and clays act as physical insecticides — damaging the inner wax coating of the insect cuticle, causing desiccation. This physical mode of action makes resistance development unlikely. Nanostructured alumina has been demonstrated as an effective insecticide against *Rhyzopertha dominica* and *Sitophilus oryzae* (grain pests).
 
 ---
 
 ## Molecular Mechanism of Nano-Fertiliser Uptake, Translocation and Action
 
-Nano-fertilisers can be applied to soil and/or foliarly. Two primary modes of entry:
+Two primary modes of nano-fertiliser entry into plants:
 
-**Foliar entry** — via trough cuticle, stomata, hydathodes, lenticels, and wounds. Preferred during unfavourable soil and weather conditions; promotes direct nutrient entry, reducing fertiliser wastage and providing rapid crop response.
+- **Foliar entry** — via stomata, hydathodes, lenticels, and wounds. Promotes direct nutrient entry, reducing wastage and giving rapid crop response.
+- **Root entry** — via root tips, lateral roots, root hairs, and rhizodermis. Root systems are highly porous to nano-fertilisers.
 
-**Root entry** — via root tips, lateral roots, root hairs, and rhizodermis. Root systems are highly porous to nano-fertilisers compared to conventional fertiliser.
-
-**Transport mechanism:**
-- NPs smaller than cell wall pore size (up to 20 nm) facilitate direct nutrient uptake
-- Transport via plasmodesmata (50–60 nm pores) enables cell-to-cell nutrient delivery
-- Higher NP uptake observed in hydroponic medium vs. sand-grown plants
-- Result: ~6–17% higher productivity and improved nutritional quality of field crops
+NPs smaller than cell wall pore size (up to 20 nm) facilitate direct nutrient uptake, and transport via plasmodesmata (50–60 nm pores) enables cell-to-cell delivery, resulting in ~6–17% higher productivity.
 
 ---
 
 ## Toxicological Impact of NP Risk and Health Hazards
 
-### Risk Framework
-
-NP application in agri-food industries lacks a transparent and precise risk control framework. Two primary research approaches:
-
-1. **Human health toxicity** — targeted to organisms, tissues, and cells
-2. **Environmental health risk** — communities of single-cell organisms, plant tissues, invertebrates, and fish
-
 ### Phytotoxicity Factors
-
-- NPs of size <5 nm can readily translocate through cell wall pores; 20 nm through plasmodesmata — smaller NPs cause more phytotoxicity at lower concentrations
-- Larger graphene oxide (GO) shows hindered translocation from roots to shoots, lowering bioaccumulation
-- NPs can cause decrease in auxins, cytokinins, and salicylic acid, causing hormone imbalance
-- Very high NP concentrations may suppress photosynthesis, resulting in plant growth suppression or death
+- NPs <5 nm readily translocate through cell wall pores — smaller NPs cause more phytotoxicity at lower concentrations
+- NPs can disrupt auxins, cytokinins, and salicylic acid, causing hormone imbalance
+- Very high concentrations may suppress photosynthesis, leading to plant death
 
 ### Soil Interaction
-
-Soil is the primary sink for NPs. Key variables:
 
 | Factor | Effect |
 |---|---|
@@ -228,65 +205,50 @@ Soil is the primary sink for NPs. Key variables:
 
 ## Future Perspectives
 
-Six critically important areas for future research:
-
-1. **Public awareness** — open government programs to educate communities about food nanotechnology, backed by adequate databases
-2. **Comprehensive risk examination** — future studies must assess risks associated with NP-based products in agriculture to inform practical strategy
-3. **Minimum concentration dose** — concentration-dependent studies in natural soil systems to identify non-toxic, field-applicable NP doses
-4. **Bioaccumulation understanding** — study trophic chain transfer in ecosystems and develop sufficient safety estimates
-5. **Soil physico-chemical interaction** — study soil rotation effects on NP fate, transport, and bioavailability to minimise toxicity to soil microbiota
-6. **Biosynthesised NPs over synthetic** — shift toward environmentally friendly biosynthesis protocols with lower or no toxicity; pilot studies in natural soil conditions
-
-### Safety Measures
-
-- Harmonise nanosafety regulation frameworks focusing on safety-by-design synthesis approaches
-- Conduct long-term physiochemical analysis of new NP-based agrochemicals before field application
-- Target environmentally based nanosafety research at accidental releases of NPs during manufacturing, use, and disposal of nanoformulised agricultural products
+1. Open government awareness programs on food nanotechnology
+2. Comprehensive risk examination of NP-based agricultural products
+3. Minimum concentration dose studies in natural soil systems
+4. Bioaccumulation and trophic chain transfer understanding
+5. Soil physico-chemical interaction studies with NPs
+6. Shift from synthetic to biosynthesised NPs with lower toxicity profiles
 
 ---
 
 ## Conclusion
 
-This review highlights the diverse roles of NPs in the agriculture and livestock industry. Nanotechnology in modern agriculture contributes to the global economy by:
-
-- Enhancing the effectiveness and agronomic efficiency of pesticides and fertilisers compared to traditional resources
-- Providing better-controlled release via nano-formulation encapsulation, protecting the environment
-- Developing nano-sensors to detect pesticide residue and soil parameters (pH, moisture)
-- Offering solutions to pressing challenges: population growth, plant diseases, animal diseases, and climate change
-
-Several nanopesticides and nanofertilisers are already marketed. The study of NP–plant interaction remains an important research priority to understand the physiological and biochemical responses imposed on plants, and emerging techniques are being developed to locate and quantify NPs through the plant system.
+This review highlights the diverse roles of NPs in agriculture. Nanotechnology contributes to the global economy by enhancing the effectiveness and agronomic efficiency of pesticides and fertilisers, providing better-controlled release via nano-formulation encapsulation, developing nano-sensors to detect pesticide residue and soil parameters, and offering solutions to challenges posed by population growth, plant diseases, and climate change.
 
 ---
 
 ## References
 
 1. Ghidan AY, Al-Antary TM, Salem NM, Awwad AM. Facile green synthetic route to the zinc oxide (ZnONPs) nanoparticles: Effect on green peach aphid and antibacterial activity.
-2. Pilarska A, Wysokowski M, Markiewicz E, Jesionowski T. Synthesis of magnesium hydroxide and its calcinates by a precipitation method with the use of magnesium sulfate and poly(ethylene glycols). *Powder Technology.*
-3. Ghidan AY, Al Antary TM, Awwad AM. Aphidicidal potential of green synthesized magnesium hydroxide nanoparticles using Olea europaea leaves extract. *ARPN Journal of Agricultural and Biological Science.* 2017.
-4. Huang S, Wang L, Liu L, Hou Y, Li L. Nanotechnology in agriculture, livestock, and aquaculture in China. A review. *Agronomy for Sustainable Development.* 2015.
+2. Pilarska A, Wysokowski M, Markiewicz E, Jesionowski T. Synthesis of magnesium hydroxide and its calcinates. *Powder Technology.*
+3. Ghidan AY et al. Aphidicidal potential of green synthesized magnesium hydroxide nanoparticles. *ARPN Journal of Agricultural and Biological Science.* 2017.
+4. Huang S et al. Nanotechnology in agriculture, livestock, and aquaculture in China. *Agronomy for Sustainable Development.* 2015.
 5. Kah M, Hofmann T. Nanopesticide research: Current trends and future priorities. *Environment International.* 2014.
 6. Mukhopadhyay SS. Nanotechnology in agriculture: Prospects and constraints. *Nanotechnology, Science and Applications.* 2014.
 7. Sekhon BS. Nanotechnology in agri-food production: An overview. *Nanotechnology, Science and Applications.* 2014.
 8. Nanowerk Spotlight. Nanotechnology in agriculture. 2014.
-9. Shankramma K, Yallappa S, Shivanna MB, Manjanna J. Fe2O3 magnetic nanoparticles to enhance S. lycopersicum (tomato) plant growth and their biomineralization. *Applied Nanoscience.* 2016.
-10. Lin D, Xing B. Phytotoxicity of nanoparticles: Inhibition of seed germination and root growth. *Environmental Pollution.* 2007.
-11. Salem NM, Albanna LS, Abdeen A, Ibrahim OQ, Awwad AI. Sulfur nanoparticles improves root and shoot growth of tomato. *Journal of Agricultural Science.* 2016.
-12. Ghidan AY, Al-Antary TM, Awwad AM, Ghidan OY, Al Araj SE, Ateyyat MA. Comparison of different green synthesized nanomaterials on green peach aphid as aphicidal potential. *Fresenius Environmental Bulletin.*
-13. Moorthy SK, Ashok CH, Rao KV, Viswanathana C. Synthesis and characterization of MgO nanoparticles by neem leaves through green method. *Materials Today: Proceedings.* 2015.
-14. Awwad A, Ahmad A. Biosynthesis, characterization, and optical properties of magnesium hydroxide and oxide nanoflakes using Citrus limon leaf extract. *Arab Journal of Physical Chemistry.* 2014.
-15. Ghidan AY, Al-Antary TM, Awwad AM, Ayad JY. Physiological effect of some nanomaterials on pepper (Capsicum annuum L.) plants. *Fresenius Environmental Bulletin.* 2018.
-16. Al-Antary T, Al-Momany A. *Pests of Garden and Home.* 1st ed. Cairo: Dar Al-Arabiah for Publications and Distributions; 2013.
-17. Al-Momany A, Al-Antary T. *Pests of Garden and Home.* 2nd ed. Amman: Publications of University of Jordan; 2008.
-18. Al-Antary T, Khader B. Toxicity of four insecticides on longevity and fecundity of three populations of the green peach aphid Myzus persicae (Aphididae: Homoptera) for three generations. *Jordan Journal of Agricultural Sciences.* 2013.
-19. Al-Antary T, Al-Dabbas M, Shaderma A. Effect of UV-radiation on methomyl, oxamyl, and carbosulfan residues in lettuce juice. *Fresenius Environmental Bulletin.* 2014.
-20. Madanat H, Al Antary T, Zarqa M. Toxicity of six ethanol plant extracts against the green peach aphid Myzus persicae Sulzer (Homopetra: Aphididae). *Fresenius Environmental Bulletin.* 2016.
-21. Jiang T, Wang Y, Meng D, Yu M. Facile synthesis and photocatalytic performance of self-assembly CuO microspheres. *Superlattices and Microstructures.* 2015.
-22. Ghidan AY, Al-Antary TM, Awwad AM. Green synthesis of copper oxide nanoparticles using Punica granatum peels extract: Effect on green peach Aphid. *Environmental Nanotechnology, Monitoring and Management.* 2016.
-23. Sahooli M, Sabbaghi S, Saboori R. Synthesis and characterization of mono sized CuO nanoparticles. *Materials Letters.* 2012.
-24. Karthik AD, Geetha K. Synthesis of copper precursor, copper and its oxide nanoparticles by green chemical reduction method and its antimicrobial activity. *Journal of Applied Pharmaceutical Science.* 2013.
-25. Mohan S, Singh Y, Verna DK, Hassan SH. Synthesis of CuO nanoparticles through green route using Citrus Limon juice and its application as nanosorbent for Cr(VI) remediation: Process optimization with RSM and ANN-GA based model. *Process Safety and Environmental Protection.* 2015.
-26. Awwad A, Ibrahim Q. Optical and X-ray diffraction characterization of biosynthesis copper oxide nanoparticles using carob leaf extract. *Arab Journal of Physical Chemistry.* 2015.
+9. Shankramma K et al. Fe2O3 magnetic nanoparticles to enhance S. lycopersicum plant growth. *Applied Nanoscience.* 2016.
+10. Lin D, Xing B. Phytotoxicity of nanoparticles. *Environmental Pollution.* 2007.
+11. Salem NM et al. Sulfur nanoparticles improves root and shoot growth of tomato. *Journal of Agricultural Science.* 2016.
+12. Ghidan AY et al. Comparison of different green synthesized nanomaterials on green peach aphid. *Fresenius Environmental Bulletin.*
+13. Moorthy SK et al. Synthesis and characterization of MgO nanoparticles by neem leaves. *Materials Today: Proceedings.* 2015.
+14. Awwad A, Ahmad A. Biosynthesis of magnesium hydroxide and oxide nanoflakes using Citrus limon leaf extract. *Arab Journal of Physical Chemistry.* 2014.
+15. Ghidan AY et al. Physiological effect of some nanomaterials on pepper plants. *Fresenius Environmental Bulletin.* 2018.
+16. Al-Antary T, Al-Momany A. *Pests of Garden and Home.* 1st ed. Cairo; 2013.
+17. Al-Momany A, Al-Antary T. *Pests of Garden and Home.* 2nd ed. Amman; 2008.
+18. Al-Antary T, Khader B. Toxicity of four insecticides on green peach aphid. *Jordan Journal of Agricultural Sciences.* 2013.
+19. Al-Antary T, Al-Dabbas M, Shaderma A. Effect of UV-radiation on insecticide residues in lettuce. *Fresenius Environmental Bulletin.* 2014.
+20. Madanat H et al. Toxicity of six ethanol plant extracts against green peach aphid. *Fresenius Environmental Bulletin.* 2016.
+21. Jiang T et al. Facile synthesis of self-assembly CuO microspheres. *Superlattices and Microstructures.* 2015.
+22. Ghidan AY et al. Green synthesis of copper oxide nanoparticles using Punica granatum. *Environmental Nanotechnology, Monitoring and Management.* 2016.
+23. Sahooli M et al. Synthesis and characterization of mono sized CuO nanoparticles. *Materials Letters.* 2012.
+24. Karthik AD, Geetha K. Synthesis of CuO nanoparticles by green chemical reduction. *Journal of Applied Pharmaceutical Science.* 2013.
+25. Mohan S et al. Synthesis of CuO nanoparticles through green route using Citrus Limon juice. *Process Safety and Environmental Protection.* 2015.
+26. Awwad A, Ibrahim Q. Characterization of biosynthesis copper oxide nanoparticles using carob leaf extract. *Arab Journal of Physical Chemistry.* 2015.
 
 ---
 
-*This review was submitted as part of the Non-Teaching Credit Course (NTCC) Summer Internship requirement at Amity University, Kolkata (2022).*
+*Submitted as part of the Non-Teaching Credit Course (NTCC) Summer Internship, Amity University Kolkata (2022).*
